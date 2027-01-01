@@ -1,0 +1,15 @@
+pycache/
+.venv/
+build/
+dist/
+TestResults/
+*.pyc
+*.log
+.env
+*.m3d
+*.a3d
+*.cdw
+*.spw
+.bak
+TestFixture/
+LIVE_TEST_.txt
